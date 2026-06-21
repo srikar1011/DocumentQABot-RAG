@@ -1,0 +1,7 @@
+google-genai>=0.1.1
+chromadb>=0.4.24
+pypdf>=4.1.0
+python-dotenv>=1.0.1
+tqdm>=4.66.2
+streamlit>=1.32.0
+reportlab>=4.1.0
